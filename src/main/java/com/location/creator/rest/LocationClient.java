@@ -19,8 +19,4 @@ public class LocationClient {
     public String createLocation(CreateLocationRequest requestBody) {
         return null;
     }
-
-    
-
-
 }
