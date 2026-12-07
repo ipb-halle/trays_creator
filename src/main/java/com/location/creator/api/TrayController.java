@@ -1,6 +1,6 @@
 package com.location.creator.api;
 
-import com.location.creator.domain.Tray;
+import com.location.creator.domain.trays.Tray;
 import com.location.creator.service.TrayImportService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

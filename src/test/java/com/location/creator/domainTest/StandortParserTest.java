@@ -1,6 +1,10 @@
 package com.location.creator.domainTest;
 
-import com.location.creator.domain.*;
+import com.location.creator.domain.locations.LocationNode;
+import com.location.creator.domain.locations.LocationTypes;
+import com.location.creator.domain.parsers.ParseResult;
+import com.location.creator.domain.parsers.StandortParser;
+import com.location.creator.domain.trays.UnresolvedReason;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;

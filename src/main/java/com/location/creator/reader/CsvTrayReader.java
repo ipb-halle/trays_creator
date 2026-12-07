@@ -1,8 +1,8 @@
 package com.location.creator.reader;
 
-import com.location.creator.domain.LocationResolver;
-import com.location.creator.domain.Tray;
-import com.location.creator.domain.TraySize;
+import com.location.creator.domain.locations.LocationResolver;
+import com.location.creator.domain.trays.Tray;
+import com.location.creator.domain.trays.TraySize;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
 

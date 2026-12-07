@@ -1,10 +1,10 @@
 package com.location.creator.persistenceTest;
 
-import com.location.creator.domain.LocationNode;
-import com.location.creator.domain.LocationTypes;
-import com.location.creator.persistence.LocationEntity;
-import com.location.creator.persistence.LocationMapper;
-import com.location.creator.persistence.LocationRepository;
+import com.location.creator.domain.locations.LocationNode;
+import com.location.creator.domain.locations.LocationTypes;
+import com.location.creator.persistence.entities.LocationEntity;
+import com.location.creator.persistence.mapers.LocationMapper;
+import com.location.creator.persistence.repos.LocationRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest;

@@ -1,5 +1,6 @@
-package com.location.creator.persistence;
+package com.location.creator.persistence.repos;
 
+import com.location.creator.persistence.entities.LocationEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

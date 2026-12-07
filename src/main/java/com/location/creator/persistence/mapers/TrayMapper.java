@@ -1,6 +1,7 @@
-package com.location.creator.persistence;
+package com.location.creator.persistence.mapers;
 
-import com.location.creator.domain.Tray;
+import com.location.creator.domain.trays.Tray;
+import com.location.creator.persistence.entities.TrayEntity;
 
 /**
  * Übersetzt zwischen Domain-{@link Tray} und JPA-{@link TrayEntity}.

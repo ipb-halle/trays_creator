@@ -1,4 +1,4 @@
-package com.location.creator.persistence;
+package com.location.creator.persistence.mapers;
 
 public class LocationTypeMapper {
 

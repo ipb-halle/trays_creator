@@ -1,4 +1,9 @@
-package com.location.creator.domain;
+package com.location.creator.domain.parsers;
+
+import com.location.creator.domain.trays.ResolvedTray;
+import com.location.creator.domain.trays.Tray;
+import com.location.creator.domain.trays.TrayParseResult;
+import com.location.creator.domain.trays.UnresolvedTray;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,7 +1,7 @@
-package com.location.creator.persistence;
+package com.location.creator.persistence.entities;
 
 
-import com.location.creator.domain.LocationTypes;
+import com.location.creator.domain.locations.LocationTypes;
 import jakarta.persistence.*;
 import lombok.*;
 

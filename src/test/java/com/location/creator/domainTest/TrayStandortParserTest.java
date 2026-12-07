@@ -1,6 +1,13 @@
 package com.location.creator.domainTest;
 
-import com.location.creator.domain.*;
+import com.location.creator.domain.locations.LocationNode;
+import com.location.creator.domain.locations.LocationResolver;
+import com.location.creator.domain.locations.LocationTypes;
+import com.location.creator.domain.parsers.TrayStandortParser;
+import com.location.creator.domain.trays.Tray;
+import com.location.creator.domain.trays.TrayParseResult;
+import com.location.creator.domain.trays.TraySize;
+import com.location.creator.domain.trays.UnresolvedReason;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;

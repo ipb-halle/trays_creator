@@ -35,3 +35,6 @@ src/main/resources/csv
 .env.properties
 src/test/resources/fixtures
 logs/
+ai/sessions/
+.claude/settings.local.json
+.claude/.dirty-since

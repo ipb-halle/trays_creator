@@ -1,4 +1,4 @@
-package com.location.creator.persistence;
+package com.location.creator.persistence.entities;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;

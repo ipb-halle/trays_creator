@@ -1,4 +1,4 @@
-package com.location.creator.domain;
+package com.location.creator.domain.locations;
 
 public enum LocationTypes {
     BUILDING("Building", false),

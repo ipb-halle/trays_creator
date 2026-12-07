@@ -1,7 +1,7 @@
 package com.location.creator.domainTest;
 
-import com.location.creator.domain.LocationNaming;
-import com.location.creator.domain.LocationTypes;
+import com.location.creator.domain.locations.LocationNaming;
+import com.location.creator.domain.locations.LocationTypes;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;

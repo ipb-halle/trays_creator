@@ -1,7 +1,7 @@
-package com.location.creator.persistence;
+package com.location.creator.persistence.entities;
 
-import com.location.creator.domain.Rooms;
-import com.location.creator.domain.TraySize;
+import com.location.creator.domain.locations.Rooms;
+import com.location.creator.domain.trays.TraySize;
 import jakarta.persistence.*;
 import lombok.*;
 

@@ -1,4 +1,4 @@
-package com.location.creator.domain;
+package com.location.creator.domain.trays;
 
 import java.util.List;
 

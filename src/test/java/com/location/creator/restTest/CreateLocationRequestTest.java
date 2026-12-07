@@ -1,8 +1,8 @@
 package com.location.creator.restTest;
 
 
-import com.location.creator.domain.LocationNode;
-import com.location.creator.domain.LocationTypes;
+import com.location.creator.domain.locations.LocationNode;
+import com.location.creator.domain.locations.LocationTypes;
 import com.location.creator.rest.CreateLocationRequest;
 import org.junit.jupiter.api.Test;
 import tools.jackson.databind.JsonNode;

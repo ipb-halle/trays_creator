@@ -1,4 +1,4 @@
-package com.location.creator.domain;
+package com.location.creator.domain.trays;
 
 public enum UnresolvedReason {
     EMPTY_PATH("Location path is missing or empty."),

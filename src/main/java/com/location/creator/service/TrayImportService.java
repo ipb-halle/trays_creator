@@ -1,10 +1,10 @@
 package com.location.creator.service;
 
-import com.location.creator.domain.Tray;
-import com.location.creator.domain.TraySize;
-import com.location.creator.persistence.TrayEntity;
-import com.location.creator.persistence.TrayMapper;
-import com.location.creator.persistence.TrayRepository;
+import com.location.creator.domain.trays.Tray;
+import com.location.creator.domain.trays.TraySize;
+import com.location.creator.persistence.entities.TrayEntity;
+import com.location.creator.persistence.mapers.TrayMapper;
+import com.location.creator.persistence.repos.TrayRepository;
 import com.location.creator.reader.CsvTrayReader;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;

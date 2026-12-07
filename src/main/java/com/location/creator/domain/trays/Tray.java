@@ -1,4 +1,6 @@
-package com.location.creator.domain;
+package com.location.creator.domain.trays;
+
+import com.location.creator.domain.locations.Rooms;
 
 /**
  * Fachliches Modell eines Trays – eine Zeile aus einer Tray-CSV.

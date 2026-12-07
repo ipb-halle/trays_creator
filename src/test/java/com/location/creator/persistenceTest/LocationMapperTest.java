@@ -1,9 +1,9 @@
 package com.location.creator.persistenceTest;
 
-import com.location.creator.domain.LocationNode;
-import com.location.creator.domain.LocationTypes;
-import com.location.creator.persistence.LocationEntity;
-import com.location.creator.persistence.LocationMapper;
+import com.location.creator.domain.locations.LocationNode;
+import com.location.creator.domain.locations.LocationTypes;
+import com.location.creator.persistence.entities.LocationEntity;
+import com.location.creator.persistence.mapers.LocationMapper;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;

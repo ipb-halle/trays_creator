@@ -1,4 +1,4 @@
-package com.location.creator.domain;
+package com.location.creator.domain.trays;
 
 /**
  * Traygröße als Kategorie. Kennt die zugehörige CSV-Datei im Classpath.

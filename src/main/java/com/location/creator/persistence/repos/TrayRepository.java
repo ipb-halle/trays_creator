@@ -1,6 +1,7 @@
-package com.location.creator.persistence;
+package com.location.creator.persistence.repos;
 
-import com.location.creator.domain.TraySize;
+import com.location.creator.domain.trays.TraySize;
+import com.location.creator.persistence.entities.TrayEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

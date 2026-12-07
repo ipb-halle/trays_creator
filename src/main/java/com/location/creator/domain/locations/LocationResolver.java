@@ -1,4 +1,4 @@
-package com.location.creator.domain;
+package com.location.creator.domain.locations;
 
 /**
  * Leitet aus einem rohen {@code standort}-String die Root-Location (Raum) ab.

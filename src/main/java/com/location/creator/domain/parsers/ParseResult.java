@@ -1,4 +1,7 @@
-package com.location.creator.domain;
+package com.location.creator.domain.parsers;
+
+import com.location.creator.domain.trays.UnresolvedReason;
+import com.location.creator.domain.locations.LocationNode;
 
 import java.util.List;
 

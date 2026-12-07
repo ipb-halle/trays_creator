@@ -1,8 +1,8 @@
 package com.location.creator.rest;
 
-import com.location.creator.domain.LocationType;
-import com.location.creator.domain.LocationTypes;
-import com.location.creator.persistence.LocationTypeFieldEmbeddable;
+import com.location.creator.domain.locations.LocationType;
+import com.location.creator.domain.locations.LocationTypes;
+import com.location.creator.persistence.entities.LocationTypeFieldEmbeddable;
 import org.springframework.stereotype.Component;
 import tools.jackson.databind.JsonNode;
 

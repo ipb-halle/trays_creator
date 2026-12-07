@@ -1,6 +1,6 @@
-package com.location.creator.domain;
+package com.location.creator.domain.locations;
 
-import com.location.creator.persistence.LocationTypeFieldEmbeddable;
+import com.location.creator.persistence.entities.LocationTypeFieldEmbeddable;
 
 import java.util.List;
 

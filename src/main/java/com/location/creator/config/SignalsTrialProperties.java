@@ -17,7 +17,4 @@ public class SignalsTrialProperties {
 
     private String baseUrl;
     private String apiKey;
-//    private String locationType;
-//    private List<String> parentLocationFields;
-//    private List<String> traysFields;
 }

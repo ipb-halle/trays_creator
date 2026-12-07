@@ -1,6 +1,7 @@
-package com.location.creator.persistence;
+package com.location.creator.persistence.mapers;
 
-import com.location.creator.domain.LocationNode;
+import com.location.creator.domain.locations.LocationNode;
+import com.location.creator.persistence.entities.LocationEntity;
 
 public final class LocationMapper {
 

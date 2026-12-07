@@ -1,4 +1,4 @@
-package com.location.creator.domain;
+package com.location.creator.domain.locations;
 
 /**
  * Kuratierte Root-Rooms (Räume) laut IPB/SNB-Nummerierungsschema.
