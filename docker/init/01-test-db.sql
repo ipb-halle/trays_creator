@@ -1,0 +1,2 @@
+CREATE DATABASE trays_test
+CREATE DATABASE trays_stub

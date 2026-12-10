@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:17
+    container_name: location_trays_db
+    environment:
+      POSTGRES_DB: trays
+      POSTGRES_USER: trays
+      POSTGRES_PASSWORD: trays
+    ports:
+      - "127.0.0.1:5431:5432"
+    volumes:
+      - location_trays_data:/var/lib/postgresql/data
+      - ./docker/init:/docker-entrypoint-initdb.d
+volumes:
+  location_trays_data:
